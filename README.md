@@ -1,13 +1,10 @@
 #### Projects
 
-**[muxrun](https://github.com/tkuramot/muxrun)**<br>
-Run and manage multiple process groups from the CLI — tmux under the hood.
+**[siki](https://github.com/tkuramot/siki)**<br>
+Run coding agents through a backlog of tickets in parallel — dependency-aware, capacity-limited, and crash-safe.
 
 **[fumi](https://github.com/tkuramot/fumi)**<br>
 Bridge the browser and your host machine — write userscripts that invoke local executables.
-
-**[obsidian-maki](https://github.com/tkuramot/obsidian-maki)**<br>
-Read and annotate PDFs and EPUBs in Obsidian, with the annotations stored as links in your notes.
 
 #### Languages
 
